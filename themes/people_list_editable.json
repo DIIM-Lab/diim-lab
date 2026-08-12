@@ -93,6 +93,20 @@
 			"group_name": "Undergraduate Students",
 			"members": [
 				{
+					"name": "Yiying Mo",
+					"type": "Mitacs Globalink intern, 2026/06 -, Information and Computing Science",
+					"description": "<lessStrong>Topic</lessStrong>: Human digital twin simulation <li> B.S. South China Agricultural University <br>",
+					"email": "",
+					"linkedin": ""
+				},
+				{
+					"name": "Arwa Mahwash",
+					"type": "Mitacs Globalink intern, 2026/07 -, Computer Science",
+					"description": "<lessStrong>Topic</lessStrong>: AI for soilless growing media design <li> B.S. University of Engineering and Technology, Lahore <br>",
+					"email": "",
+					"linkedin": ""
+				},
+				{
 					"name": "Mostafa Radwan",
 					"type": "URA, 2026/05 -, System and Computing Engineering",
 					"description": "<lessStrong>Topic</lessStrong>: Robotic gripper design <li> B.S. University of Guelph <br>",
