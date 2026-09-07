@@ -86,6 +86,13 @@
 					"description": "<lessStrong>Topic</lessStrong>: Soilless growing media design <li> B.S. The University of British Columbia <br>",
 					"email": "",
 					"linkedin": "https://www.linkedin.com/in/kendal-cabral-922806344/"
+				},
+				{
+					"name": "Hunter Adelson",
+					"type": "Computer Engineering, 2026/09 -",
+					"description": "<lessStrong>Topic</lessStrong>: UAV for strawberry pollination <li> B.S. University of Guelph <br>",
+					"email": "",
+					"linkedin": "https://www.linkedin.com/in/hunter-adelson-019414271/"
 				}
 			]
 		},
@@ -112,21 +119,8 @@
 					"description": "<lessStrong>Topic</lessStrong>: Robotic gripper design <li> B.S. University of Guelph <br>",
 					"email": "",
 					"linkedin": ""
-				},
-				{
-					"name": "Ahmad Alwan",
-					"type": "URA, 2026/05 -, Computer Engineering",
-					"description": "<lessStrong>Topic</lessStrong>: AM quality prediction <li> B.S. University of Guelph <br>",
-					"email": "",
-					"linkedin": ""
-				},
-				{
-					"name": "Abdelrhman Aldeeb",
-					"type": "URA, 2026/05 -, Computer Engineering",
-					"description": "<lessStrong>Topic</lessStrong>: AM quality prediction <li> B.S. McMaster University <br>",
-					"email": "",
-					"linkedin": ""
 				}
+
 			]
 		},
 		{
@@ -354,6 +348,20 @@
 		{
 			"group_name": "Alumni - Undergrad",
 			"members": [
+				{
+					"name": "Ahmad Alwan",
+					"type": "URA, 2026/05 - 2026/08, Computer Engineering",
+					"description": "<lessStrong>Topic</lessStrong>: AM quality prediction <li> B.S. University of Guelph <br>",
+					"email": "",
+					"linkedin": ""
+				},
+				{
+					"name": "Abdelrhman Aldeeb",
+					"type": "URA, 2026/05 -2026/08, Computer Engineering",
+					"description": "<lessStrong>Topic</lessStrong>: AM quality prediction <li> B.S. McMaster University <br>",
+					"email": "",
+					"linkedin": ""
+				},
 				{
 					"name": "Sebastian Valencia",
 					"type": "Mitacs Globalink Intern, 2025/05 -2025/08, Engineering Physics",
