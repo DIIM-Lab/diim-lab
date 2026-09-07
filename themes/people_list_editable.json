@@ -10,13 +10,7 @@
 		{
 			"group_name": "Research Staff",
 			"members": [
-				{
-					"name": "Mohammadreza Zare",
-					"type": "Research Assistant, 2026/01 - <br> ",
-					"description": "<lessStrong>Topic</lessStrong>: Soilless growing media knowledge representation and learning <br> <li> B.S. University of Tehran </li>  <br>",
-					"email": "zare@uoguelph.ca",
-					"linkedin": ""
-				}
+
 			]
 		},
 
@@ -93,6 +87,20 @@
 					"description": "<lessStrong>Topic</lessStrong>: UAV for strawberry pollination <li> B.S. University of Guelph <br>",
 					"email": "",
 					"linkedin": "https://www.linkedin.com/in/hunter-adelson-019414271/"
+				},
+				{
+					"name": "Mohammadreza Zare",
+					"type": "Computer Science, 2026/09 - <br> ",
+					"description": "<lessStrong>Topic</lessStrong>: Soilless growing media knowledge representation and learning <br> <li> B.S. University of Tehran </li>  <br>",
+					"email": "zare@uoguelph.ca",
+					"linkedin": ""
+				},
+				{
+					"name": "Saim Azfar",
+					"type": "Computer Science, 2026/09 - <br>",
+					"description": "<lessStrong>Topic</lessStrong>: Human-AI collaboration for nuclear power plant <br> <li> B.S. York University </li>  <br>",
+					"email": "zare@uoguelph.ca",
+					"linkedin": ""
 				}
 			]
 		},
