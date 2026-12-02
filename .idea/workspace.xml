@@ -3,8 +3,8 @@
   <component name="ChangeListManager">
     <list default="true" id="ff7af2f1-1679-4bbb-9ea9-ea6480fc62b4" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/people_list_editable.json" beforeDir="false" afterPath="$PROJECT_DIR$/themes/people_list_editable.json" afterDir="false" />
     </list>
-    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,15 +13,88 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000014637208852" />
+      <entry key="MS500" value="1.1079174448218014" />
+      <entry key="S2" value="1.573156092864189" />
+      <entry key="S5" value="1.8004048587279988" />
+      <entry key="S10" value="1.897140159861312" />
+      <entry key="S30" value="2.5030115255250065" />
+      <entry key="S60" value="4.152895557578673" />
+      <entry key="M2" value="6.393533894313553" />
+      <entry key="M5" value="8.750824806774817" />
+      <entry key="M10" value="9.793641242766489" />
+      <entry key="M15" value="10.176375695142008" />
+      <entry key="M30" value="10.578172373605819" />
+      <entry key="H1" value="10.786519843435789" />
+      <entry key="H2" value="10.892610352844432" />
+      <entry key="H4" value="10.946141775259875" />
+      <entry key="D1" value="10.99100084844892" />
+      <entry key="W1" value="10.998713847898111" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8827158273516785" />
+      <entry key="MS500" value="1.080467513434356" />
+      <entry key="S2" value="1.5631754107009008" />
+      <entry key="S5" value="1.7958071805409408" />
+      <entry key="S10" value="1.894713022677243" />
+      <entry key="S30" value="2.50190558682831" />
+      <entry key="S60" value="4.151865369575722" />
+      <entry key="M2" value="6.392663118887128" />
+      <entry key="M5" value="8.7503182504361" />
+      <entry key="M10" value="9.793351962031627" />
+      <entry key="M15" value="10.176173945733144" />
+      <entry key="M30" value="10.578066806290247" />
+      <entry key="H1" value="10.786465838592699" />
+      <entry key="H2" value="10.892583038929008" />
+      <entry key="H4" value="10.946128039641588" />
+      <entry key="D1" value="10.990998548186736" />
+      <entry key="W1" value="10.998713519019141" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
   <component name="ProjectId" id="1hLYsBT32QwSEaLzfoz66mhDQuZ" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
-  <component name="PropertiesComponent">
-    <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
-    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
   </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "D:/Guelph/OneDrive - University of Guelph/Github/DIIMLab",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\Github\DIIMLab" />
@@ -39,6 +112,13 @@
       </list>
     </option>
   </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SvnConfiguration">
     <configuration />
   </component>
@@ -52,6 +132,9 @@
     </task>
     <servers />
   </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
   <component name="UnknownFeatures">
     <option featureType="com.intellij.fileTypeFactory" implementationName="*.css" />
   </component>
@@ -60,9 +143,7 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State>
-              <option name="COLUMN_ORDER" />
-            </State>
+            <State />
           </value>
         </entry>
       </map>
